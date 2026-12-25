@@ -1,0 +1,942 @@
+[
+  {
+    "id": "m01",
+    "source_id": "M01",
+    "name": "蝴蝶纹",
+    "type": "pattern",
+    "category": "animal_mythology",
+    "category_label": "动物与神话",
+    "display_category": "经典纹样",
+    "subcategory": "动物纹",
+    "region": "苗绣多地可见；本条不限定单一支系。中央民族大学民族博物馆藏贵州凯里、台江及湖南湘西苗族背孩带均记录有蝴蝶图案。",
+    "description": "可作单体蝴蝶、彩蝶，亦可与花鸟、凤鸟等组合；具体翅形、对称方式和配色随实物与地区变化。",
+    "visual_characteristics": "可作单体蝴蝶、彩蝶，亦可与花鸟、凤鸟等组合；具体翅形、对称方式和配色随实物与地区变化。",
+    "cultural_background": "中央民族大学民族博物馆馆藏说明将蝴蝶列入苗族人心目中的吉祥动物；中国非遗网记录苗族创世神话中的蝴蝶妈妈。不同作品中的蝴蝶是否都指向蝴蝶妈妈，待核实。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "以镜像翅形做织物边饰或配件纹章；保留来源说明，避免把新构图称为某支系传统图样。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "来源页面含馆藏/作品图片；本条未复制图片，具体图像版权和再利用许可未确认，待授权。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中央民族大学民族博物馆：背孩带",
+        "url": "https://bwg.muc.edu.cn/info/1021/1137.htm"
+      },
+      {
+        "title": "中国非遗网：探寻“非遗购物节”里的苗绣“密码”",
+        "url": "https://www.ihchina.cn/art/detail/id/25030.html"
+      }
+    ],
+    "verification_status": "已核实图案出现及部分馆藏信息；一般化寓意待核实。",
+    "record_title": "蝴蝶纹"
+  },
+  {
+    "id": "m02",
+    "source_id": "M02",
+    "name": "脊宇鸟纹",
+    "type": "pattern",
+    "category": "animal_mythology",
+    "category_label": "动物与神话",
+    "display_category": "经典纹样",
+    "subcategory": "鸟类纹",
+    "region": "贵州苗绣资料；来源叙述涉及贵州施秉苗绣传承人龙禄颖，不能据此推定为贵州所有苗绣的统一纹样。",
+    "description": "资料称其为传统纹样；具体鸟形、比例、配色应以可授权的实物图或传承人口述为准，待核实。",
+    "visual_characteristics": "资料称其为传统纹样；具体鸟形、比例、配色应以可授权的实物图或传承人口述为准，待核实。",
+    "cultural_background": "传承人称脊宇鸟是苗族观念中的祥瑞之鸟；在其讲述的创世神话中，脊宇鸟帮助蝴蝶妈妈孵化出人类祖先与世间万物。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "可将鸟形与“孵化/新生”主题做动态视觉，但采用原创轮廓并标明现代演绎。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "来源页面有苗绣作品/标识图片，但未确认其中哪幅为该纹样的独立实物图；未复制，授权待核实。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：探寻“非遗购物节”里的苗绣“密码”",
+        "url": "https://www.ihchina.cn/art/detail/id/25030.html"
+      }
+    ],
+    "verification_status": "寓意依据传承人公开讲述已核实；造型细节待核实。",
+    "record_title": "脊宇鸟纹"
+  },
+  {
+    "id": "m03",
+    "source_id": "M03",
+    "name": "鱼纹",
+    "type": "pattern",
+    "category": "animal_mythology",
+    "category_label": "动物与神话",
+    "display_category": "经典纹样",
+    "subcategory": "动物纹",
+    "region": "贵州从江、凯里、台江等公开资料涉及地区；鱼纹见于不同地区的苗族绣品记录。",
+    "description": "来源记载鱼纹常见于苗绣，可与鸟纹组合于背孩带；具体鱼身比例、鳞片、鱼尾及组合方式依实物而异。",
+    "visual_characteristics": "来源记载鱼纹常见于苗绣，可与鸟纹组合于背孩带；具体鱼身比例、鳞片、鱼尾及组合方式依实物而异。",
+    "cultural_background": "中央民族大学民族博物馆将特定苗族背孩带上的鱼列为吉祥动物。该资料未给出所有鱼纹的统一寓意，具体含义待核实。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "可把鱼身转为连续曲线，用于围巾或包装的重复纹样；避免直接套用未经核实的“年年有余”等解释。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "民族博物馆页面展示有台江苗族背孩带鱼鸟纹实物图；未复制，图像许可未确认。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中央民族大学民族博物馆：背孩带",
+        "url": "https://bwg.muc.edu.cn/info/1021/1137.htm"
+      },
+      {
+        "title": "中国非遗网：韦祖英与苗绣",
+        "url": "https://www.ihchina.cn/art/detail/id/26865.html"
+      }
+    ],
+    "verification_status": "图案出现、局部实物与馆藏地域已核实；统一寓意待核实。",
+    "record_title": "鱼纹"
+  },
+  {
+    "id": "m04",
+    "source_id": "M04",
+    "name": "鸳鸯纹",
+    "type": "pattern",
+    "category": "animal_mythology",
+    "category_label": "动物与神话",
+    "display_category": "经典纹样",
+    "subcategory": "动物纹",
+    "region": "贵州从江斗里镇马安村传承人韦祖英的苗绣实践中有记录。",
+    "description": "传承人以剪纸方式示范一对白色鸳鸯；其访谈指出，相同题材的大小、位置、动作、颜色可以不同，但构图需协调。",
+    "visual_characteristics": "传承人以剪纸方式示范一对白色鸳鸯；其访谈指出，相同题材的大小、位置、动作、颜色可以不同，但构图需协调。",
+    "cultural_background": "来源确认鸳鸯是苗绣图案题材之一，但没有给出该地区鸳鸯纹的传统寓意解释，待核实。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "可利用成对形象探索不完全对称的现代构图，并在图注中标明这是设计方案，不宣称为传统寓意。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "页面含传承人和作品图片；未复制，权利人及许可范围未确认。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：苗族传统刺绣传承人韦祖英",
+        "url": "https://www.ihchina.cn/art/detail/id/26865.html"
+      }
+    ],
+    "verification_status": "题材、地区与构图访谈已核实；文化寓意待核实。",
+    "record_title": "鸳鸯纹"
+  },
+  {
+    "id": "m05",
+    "source_id": "M05",
+    "name": "花草纹",
+    "type": "pattern",
+    "category": "plant",
+    "category_label": "植物",
+    "display_category": "经典纹样",
+    "subcategory": "植物纹",
+    "region": "苗绣多地有公开记录；本条不作支系限定。",
+    "description": "花与草可单独出现，也可铺陈为画面背景；从江传承人指出素材取自日常所见花草，重视组合与疏密协调。",
+    "visual_characteristics": "花与草可单独出现，也可铺陈为画面背景；从江传承人指出素材取自日常所见花草，重视组合与疏密协调。",
+    "cultural_background": "来源将花草列为常见题材、生活观察素材；没有给出花草纹统一的传统象征含义，待核实。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "按真实植物形态建立可扩展的花叶组件库，区分自然观察草图与传统纹样复原。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "来源页含报道图片；本条未复制，图像授权未确认。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：苗族传统刺绣传承人韦祖英",
+        "url": "https://www.ihchina.cn/art/detail/id/26865.html"
+      }
+    ],
+    "verification_status": "题材与创作来源已核实；具体植物种类和寓意待核实。",
+    "record_title": "花草纹"
+  },
+  {
+    "id": "m06",
+    "source_id": "M06",
+    "name": "百鸟纹",
+    "type": "pattern",
+    "category": "animal_mythology",
+    "category_label": "动物与神话",
+    "display_category": "经典纹样",
+    "subcategory": "鸟类纹",
+    "region": "贵州榕江县摆贝苗族服饰；适用范围限来源所述摆贝苗族支系。",
+    "description": "摆贝“百鸟衣羽毛裙”的衣裙图案以百鸟造型为主体，龙、凤形象穿插其间。",
+    "visual_characteristics": "摆贝“百鸟衣羽毛裙”的衣裙图案以百鸟造型为主体，龙、凤形象穿插其间。",
+    "cultural_background": "中国非遗网明确将摆贝百鸟衣的百鸟主体与该支系的鸟图腾崇拜联系起来。不可泛化为所有苗族支系的共同信仰。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "可从“多鸟构成整体”的构图关系提取模块化图形；如借用百鸟衣名称或造型，应注明摆贝地域背景并尊重传承者意见。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "项目页面可能含服饰图像；本条未复制，具体图像授权待核实。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：苗族服饰",
+        "url": "https://www.ihchina.cn/project_details/15045/"
+      }
+    ],
+    "verification_status": "地域、主体造型及来源所载含义已核实。",
+    "record_title": "百鸟纹"
+  },
+  {
+    "id": "m07",
+    "source_id": "M07",
+    "name": "龙纹",
+    "type": "pattern",
+    "category": "animal_mythology",
+    "category_label": "动物与神话",
+    "display_category": "经典纹样",
+    "subcategory": "动物/神兽纹",
+    "region": "苗绣多地可见；摆贝苗族服饰资料记载龙形穿插于百鸟衣图案中。",
+    "description": "公开资料记录龙纹作为苗绣题材及摆贝百鸟衣的伴随形象；具体龙形形制应按地区和实物分别建档。",
+    "visual_characteristics": "公开资料记录龙纹作为苗绣题材及摆贝百鸟衣的伴随形象；具体龙形形制应按地区和实物分别建档。",
+    "cultural_background": "中央民族大学民族博物馆称特定苗族背孩带上的龙为吉祥动物；此为馆藏说明，不代表所有龙纹均有同一含义。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "可以抽取曲线动势制作边框或连续图案，避免把汉地龙形直接套称为某苗族支系传统龙纹。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "馆藏页面含实物图片；未复制，许可待核实。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中央民族大学民族博物馆：背孩带",
+        "url": "https://bwg.muc.edu.cn/info/1021/1137.htm"
+      },
+      {
+        "title": "中国非遗网：苗族服饰",
+        "url": "https://www.ihchina.cn/project_details/15045/"
+      }
+    ],
+    "verification_status": "题材与特定馆藏用途已核实；不同地区造型及解释待核实。",
+    "record_title": "龙纹"
+  },
+  {
+    "id": "m08",
+    "source_id": "M08",
+    "name": "凤纹",
+    "type": "pattern",
+    "category": "animal_mythology",
+    "category_label": "动物与神话",
+    "display_category": "经典纹样",
+    "subcategory": "鸟类纹",
+    "region": "中央民族大学民族博物馆记录的贵州惠水苗族民国背孩带有“双凤戏牡丹”图案。",
+    "description": "馆藏说明确认“双凤戏牡丹”组合；其余造型细节应以该件馆藏实物为准。",
+    "visual_characteristics": "馆藏说明确认“双凤戏牡丹”组合；其余造型细节应以该件馆藏实物为准。",
+    "cultural_background": "该馆藏说明称此件图案寓意富贵、多子多福。该解释限于馆藏对具体器物的说明，不推广为所有凤纹的通义。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "若使用双凤与花卉构图，可采用当代线稿或材质表达，并在产品说明中注明灵感来自馆藏记录。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "来源页有背孩带藏品图；未复制，授权与数字图像使用条件待核实。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中央民族大学民族博物馆：背孩带",
+        "url": "https://bwg.muc.edu.cn/info/1021/1137.htm"
+      }
+    ],
+    "verification_status": "具体器物、图案与页面所载寓意已核实。",
+    "record_title": "凤纹"
+  },
+  {
+    "id": "m09",
+    "source_id": "M09",
+    "name": "虾纹",
+    "type": "pattern",
+    "category": "animal_mythology",
+    "category_label": "动物与神话",
+    "display_category": "经典纹样",
+    "subcategory": "动物纹",
+    "region": "贵州台江苗族服饰资料有记载。",
+    "description": "被列为衣襟、衣袖、围腰、裙子、下摆等部位的图案之一；详细造型与布局待核对实物。",
+    "visual_characteristics": "被列为衣襟、衣袖、围腰、裙子、下摆等部位的图案之一；详细造型与布局待核对实物。",
+    "cultural_background": "来源仅证明虾纹为台江苗族服饰图案，不提供其固定象征含义，待核实。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "可尝试将虾的节段结构转化为节奏性边饰，注明属于现代设计提取。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "该项目文字页未为本条指定单独图像；暂无已核对的可用图像，授权待核实。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：苗族服饰",
+        "url": "https://www.ihchina.cn/project_details/15045/"
+      }
+    ],
+    "verification_status": "地区与题材出现已核实；造型与文化解释待核实。",
+    "record_title": "虾纹"
+  },
+  {
+    "id": "m10",
+    "source_id": "M10",
+    "name": "石蚌纹",
+    "type": "pattern",
+    "category": "animal_mythology",
+    "category_label": "动物与神话",
+    "display_category": "经典纹样",
+    "subcategory": "动物纹",
+    "region": "贵州台江苗族服饰资料有记载。",
+    "description": "来源列为服饰上的图案之一；“石蚌”具体形态、绣片位置及是否存在地方异名待实物核验。",
+    "visual_characteristics": "来源列为服饰上的图案之一；“石蚌”具体形态、绣片位置及是否存在地方异名待实物核验。",
+    "cultural_background": "现有来源未提供该纹样的具体文化含义，待核实。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "先通过馆藏或当地传承人确认“石蚌”指涉，再开展形态转译；在核验前不将其简化为普通青蛙纹。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "未找到并核实独立图像；无可复用图片，授权待核实。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：苗族服饰",
+        "url": "https://www.ihchina.cn/project_details/15045/"
+      }
+    ],
+    "verification_status": "题材名称及台江服饰关联已核实；具体指涉、形态与寓意待核实。",
+    "record_title": "石蚌纹"
+  },
+  {
+    "id": "m11",
+    "source_id": "M11",
+    "name": "蜘蛛纹",
+    "type": "pattern",
+    "category": "animal_mythology",
+    "category_label": "动物与神话",
+    "display_category": "经典纹样",
+    "subcategory": "动物纹",
+    "region": "贵州台江苗族服饰资料有记载。",
+    "description": "来源将蜘蛛列为服饰图案题材之一；具体造型、组合和针法未在该页面展开。",
+    "visual_characteristics": "来源将蜘蛛列为服饰图案题材之一；具体造型、组合和针法未在该页面展开。",
+    "cultural_background": "来源未给出蜘蛛纹的固定象征解释，待核实。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "可研究放射状足部与网状结构的构成，设计时注明为形态提取，不擅自附会“守护”等传统寓意。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "来源页未指定本条单独图像；授权待核实。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：苗族服饰",
+        "url": "https://www.ihchina.cn/project_details/15045/"
+      }
+    ],
+    "verification_status": "题材与地区已核实；造型及寓意待核实。",
+    "record_title": "蜘蛛纹"
+  },
+  {
+    "id": "m12",
+    "source_id": "M12",
+    "name": "蛇纹",
+    "type": "pattern",
+    "category": "animal_mythology",
+    "category_label": "动物与神话",
+    "display_category": "经典纹样",
+    "subcategory": "动物纹",
+    "region": "贵州台江苗族服饰资料有记载。",
+    "description": "来源列出蛇纹为衣饰图案题材；具体蛇形轮廓、盘绕方式及地区差异需据实物核验。",
+    "visual_characteristics": "来源列出蛇纹为衣饰图案题材；具体蛇形轮廓、盘绕方式及地区差异需据实物核验。",
+    "cultural_background": "现有来源没有给出该蛇纹的固定含义，待核实。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "可将曲折线形作为现代边饰研究方向；避免添加未经来源支持的图腾、祖先或护佑解释。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "暂无已核实且可复用的单独图像；授权待核实。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：苗族服饰",
+        "url": "https://www.ihchina.cn/project_details/15045/"
+      }
+    ],
+    "verification_status": "题材及台江关联已核实；形态细节、含义待核实。",
+    "record_title": "蛇纹"
+  },
+  {
+    "id": "m13",
+    "source_id": "M13",
+    "name": "链子纹",
+    "type": "pattern",
+    "category": "geometry_nature",
+    "category_label": "几何与自然",
+    "display_category": "经典纹样",
+    "subcategory": "几何/连续纹（暂定，具体类别待核实）",
+    "region": "贵州台江苗族服饰资料有记载。",
+    "description": "来源只列名称“链子”，没有给出图形示例；是否为环扣式连续几何纹、以及地方命名范围均待核实。",
+    "visual_characteristics": "来源只列名称“链子”，没有给出图形示例；是否为环扣式连续几何纹、以及地方命名范围均待核实。",
+    "cultural_background": "未见可靠来源解释，待核实。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "取得具体图像或传承人口述后再做组件化设计；现阶段不要仅凭名称绘制并称为传统链子纹。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "未确认具体图像来源；授权待核实。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：苗族服饰",
+        "url": "https://www.ihchina.cn/project_details/15045/"
+      }
+    ],
+    "verification_status": "名称及台江服饰关联已核实；形态、类别、寓意待核实。",
+    "record_title": "链子纹"
+  },
+  {
+    "id": "m14",
+    "source_id": "M14",
+    "name": "花树纹",
+    "type": "pattern",
+    "category": "plant",
+    "category_label": "植物",
+    "display_category": "经典纹样",
+    "subcategory": "植物/组合纹",
+    "region": "贵州台江苗族服饰资料有记载。",
+    "description": "作为服饰图案题材列出；树干、枝叶、花朵的构图方式及是否与其他纹样组合待核实。",
+    "visual_characteristics": "作为服饰图案题材列出；树干、枝叶、花朵的构图方式及是否与其他纹样组合待核实。",
+    "cultural_background": "来源未提供该名称对应的具体寓意，待核实。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "可以“枝干组织花朵”的结构做可变式图案组件，需注明为现代创作。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "暂未核对到独立图像；授权待核实。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：苗族服饰",
+        "url": "https://www.ihchina.cn/project_details/15045/"
+      }
+    ],
+    "verification_status": "名称及地区已核实；形态、寓意待核实。",
+    "record_title": "花树纹"
+  },
+  {
+    "id": "m15",
+    "source_id": "M15",
+    "name": "山川河流纹",
+    "type": "pattern",
+    "category": "geometry_nature",
+    "category_label": "几何与自然",
+    "display_category": "经典纹样",
+    "subcategory": "自然景物纹",
+    "region": "贵州台江苗族服饰资料提及山川河流类图案。",
+    "description": "来源以“山川河流”概述服饰图案题材，没有进一步说明线形、方位或组合规则。",
+    "visual_characteristics": "来源以“山川河流”概述服饰图案题材，没有进一步说明线形、方位或组合规则。",
+    "cultural_background": "中国非遗网概述苗族服饰纹样可承载对自然、宇宙与族群历史的认知；没有把该类纹样逐一释义，具体含义待核实。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "可用层叠线条表现地貌与水流，作为现代景观主题设计；不要声称某一线条固定代表特定河流或迁徙路线。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "暂无具体纹样图像对应；授权待核实。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：苗族服饰",
+        "url": "https://www.ihchina.cn/project_details/15045/"
+      },
+      {
+        "title": "中国非遗网：苗绣“密码”",
+        "url": "https://www.ihchina.cn/art/detail/id/25030.html"
+      }
+    ],
+    "verification_status": "题材类别及概述已核实；具体图式与含义待核实。",
+    "record_title": "山川河流纹"
+  },
+  {
+    "id": "m16",
+    "source_id": "M16",
+    "name": "野兽纹",
+    "type": "pattern",
+    "category": "animal_mythology",
+    "category_label": "动物与神话",
+    "display_category": "经典纹样",
+    "subcategory": "动物纹",
+    "region": "苗绣题材综述中出现，未限定地区。",
+    "description": "中国非遗网把野兽列为苗绣题材之一；没有列明具体动物种类或造型特征。",
+    "visual_characteristics": "中国非遗网把野兽列为苗绣题材之一；没有列明具体动物种类或造型特征。",
+    "cultural_background": "未见该综述对“野兽纹”作统一寓意解释，待核实。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "在数据库中保留为上位索引；获得地方名称和实物资料后拆分为具体动物条目，避免虚构“野兽纹”标准图形。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "来源页没有为“野兽纹”单独指定图片；授权待核实。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：苗绣“密码”",
+        "url": "https://www.ihchina.cn/art/detail/id/25030.html"
+      }
+    ],
+    "verification_status": "题材类别已核实；具体对象、地区、造型与寓意待核实。",
+    "record_title": "野兽纹"
+  },
+  {
+    "id": "m17",
+    "source_id": "M17",
+    "name": "牲畜纹",
+    "type": "pattern",
+    "category": "animal_mythology",
+    "category_label": "动物与神话",
+    "display_category": "经典纹样",
+    "subcategory": "动物纹",
+    "region": "苗绣题材综述中出现，未限定地区。",
+    "description": "来源列举牲畜为题材，但未说明动物种类、图形或具体作品。",
+    "visual_characteristics": "来源列举牲畜为题材，但未说明动物种类、图形或具体作品。",
+    "cultural_background": "未见针对牲畜纹的统一解释，待核实。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "作为主题标签使用；待确认具体动物及地方语境后再进行视觉开发。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "暂无可对应的单独纹样图像；授权待核实。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：苗绣“密码”",
+        "url": "https://www.ihchina.cn/art/detail/id/25030.html"
+      }
+    ],
+    "verification_status": "上位题材已核实；具体动物、地区、造型及含义待核实。",
+    "record_title": "牲畜纹"
+  },
+  {
+    "id": "m18",
+    "source_id": "M18",
+    "name": "抽象符号纹",
+    "type": "pattern",
+    "category": "geometry_nature",
+    "category_label": "几何与自然",
+    "display_category": "经典纹样",
+    "subcategory": "抽象/几何符号（概括条目）",
+    "region": "苗绣题材综述中出现，未限定地区。",
+    "description": "中国非遗网提到各种抽象符号，但没有提供符号清单或图形释读；本条仅作待扩展分类入口。",
+    "visual_characteristics": "中国非遗网提到各种抽象符号，但没有提供符号清单或图形释读；本条仅作待扩展分类入口。",
+    "cultural_background": "来源概述纹样可表达对自然、宇宙、生命和族群历史的认知，但未将某个抽象符号与具体含义一一对应。逐符号解释待核实。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "需依据明确的实物编号、地区和传承人释读开展设计；禁止算法把无来源几何形自动标注为传统符号及寓意。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "来源页未提供可据以识别各类抽象符号的开放素材；授权待核实。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：苗绣“密码”",
+        "url": "https://www.ihchina.cn/art/detail/id/25030.html"
+      }
+    ],
+    "verification_status": "题材类别和总体背景已核实；具体符号及释义待核实。",
+    "record_title": "抽象符号纹"
+  },
+  {
+    "id": "m19",
+    "source_id": "M19",
+    "name": "太阳纹",
+    "type": "pattern",
+    "category": "geometry_nature",
+    "category_label": "几何与自然",
+    "display_category": "经典纹样",
+    "subcategory": "自然/几何纹",
+    "region": "贵州贵阳花溪苗族挑花资料。",
+    "description": "太阳列于花溪苗族挑花常见图案清单；页面未给出单独图例或标准造型。",
+    "visual_characteristics": "太阳列于花溪苗族挑花常见图案清单；页面未给出单独图例或标准造型。",
+    "cultural_background": "来源将花溪挑花整体描述为承载历史传说、追念先祖、表达爱情与美化自身等功能，但没有明确说太阳纹逐一对应其中哪种含义，待核实。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "可从放射结构开发现代图形，避免自定放射线数量并赋予未经证实的传统解释。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "页面未为本条提供单独的太阳纹图像出处；授权待核实。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：苗绣（花溪苗绣）",
+        "url": "https://www.ihchina.cn/art/detail/id/13987.html"
+      }
+    ],
+    "verification_status": "地区和题材清单已核实；形态与专属寓意待核实。",
+    "record_title": "太阳纹"
+  },
+  {
+    "id": "m20",
+    "source_id": "M20",
+    "name": "青蛙纹",
+    "type": "pattern",
+    "category": "animal_mythology",
+    "category_label": "动物与神话",
+    "display_category": "经典纹样",
+    "subcategory": "动物纹",
+    "region": "贵州贵阳花溪苗族挑花资料。",
+    "description": "青蛙列在花溪挑花图案清单中；来源没有给出图例。与台江资料中的“石蚌”是否相关，待核实，不作等同处理。",
+    "visual_characteristics": "青蛙列在花溪挑花图案清单中；来源没有给出图例。与台江资料中的“石蚌”是否相关，待核实，不作等同处理。",
+    "cultural_background": "来源未对青蛙纹单独释义，待核实。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "先以花溪挑花实物或传承人口述核准轮廓，再制作数字图案；不要从其他民族的蛙纹寓意类推。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "未核实到本条对应的单独图片；授权待核实。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：苗绣（花溪苗绣）",
+        "url": "https://www.ihchina.cn/art/detail/id/13987.html"
+      },
+      {
+        "title": "中国非遗网：苗族服饰",
+        "url": "https://www.ihchina.cn/project_details/15045/"
+      }
+    ],
+    "verification_status": "花溪题材清单已核实；“青蛙”与“石蚌”关系、造型及寓意待核实。",
+    "record_title": "青蛙纹"
+  },
+  {
+    "id": "c01",
+    "source_id": "C01",
+    "name": "平绣",
+    "type": "craft",
+    "category": "technique_other",
+    "category_label": "其他工艺",
+    "display_category": "传统工艺",
+    "subcategory": "刺绣针法（非纹样）",
+    "region": "苗绣多地使用；中国非遗网列举雷山双针锁绣等当地技法时也提及平绣与破线绣的组合表达；馆藏背孩带资料列平绣为常见技法。",
+    "description": "此处“造型”指工艺效果：以线迹铺陈形成平面图案。具体针脚、起落针及当地称谓差异需要传承人确认。",
+    "visual_characteristics": "此处“造型”指工艺效果：以线迹铺陈形成平面图案。具体针脚、起落针及当地称谓差异需要传承人确认。",
+    "cultural_background": "工艺本身不等于特定文化寓意；含义取决于作品题材、使用情境和地方解释，待核实。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "数字模拟可用线迹方向与密度表现平面铺绣质感，明确标为视觉模拟，不作为工艺教学替代。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "来源页面含绣品图像；未复制，授权待核实。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：苗绣“密码”",
+        "url": "https://www.ihchina.cn/art/detail/id/25030.html"
+      },
+      {
+        "title": "中国非遗网：花溪苗绣",
+        "url": "https://www.ihchina.cn/art/detail/id/13987.html"
+      },
+      {
+        "title": "中央民族大学民族博物馆：背孩带",
+        "url": "https://bwg.muc.edu.cn/info/1021/1137.htm"
+      }
+    ],
+    "verification_status": "作为刺绣工艺出现已核实；地区针法差异与工序细节待核实。",
+    "record_title": "平绣"
+  },
+  {
+    "id": "c02",
+    "source_id": "C02",
+    "name": "破线绣",
+    "type": "craft",
+    "category": "technique_other",
+    "category_label": "其他工艺",
+    "display_category": "传统工艺",
+    "subcategory": "刺绣针法（非纹样）",
+    "region": "中国非遗网报道贵州苗绣作品及传承人龙禄颖时提及；地区具体适用范围待核实。",
+    "description": "资料将其与平绣并列为作品的手工技法；具体拆线规格、针法操作及视觉效果在该文未展开，待核实。",
+    "visual_characteristics": "资料将其与平绣并列为作品的手工技法；具体拆线规格、针法操作及视觉效果在该文未展开，待核实。",
+    "cultural_background": "属于制作技法，不是图案名称；来源未给出独立象征含义。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "在数字样稿中可将“线材细分/线迹变化”作为待传承人确认的视觉研究，不据此声称复原了真实破线绣。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "来源页有作品图片，但未确认图中技法对应；未复制，授权待核实。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：探寻“非遗购物节”里的苗绣“密码”",
+        "url": "https://www.ihchina.cn/art/detail/id/25030.html"
+      }
+    ],
+    "verification_status": "技法名称被可靠来源提及；操作定义与地区范围待核实。",
+    "record_title": "破线绣"
+  },
+  {
+    "id": "c03",
+    "source_id": "C03",
+    "name": "辫绣",
+    "type": "craft",
+    "category": "technique_other",
+    "category_label": "其他工艺",
+    "display_category": "传统工艺",
+    "subcategory": "刺绣针法（非纹样）",
+    "region": "雷山苗绣资料及中央民族大学民族博物馆背孩带资料均提及；具体各地做法未统一。",
+    "description": "作为刺绣技法名称被记录；资料未在所引页面展开完整操作步骤或针迹结构，需传承人/工艺记录进一步确认。",
+    "visual_characteristics": "作为刺绣技法名称被记录；资料未在所引页面展开完整操作步骤或针迹结构，需传承人/工艺记录进一步确认。",
+    "cultural_background": "工艺类别本身没有单一寓意，不能与某个纹样含义混为一谈。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "可作为视觉语言研究主题，需经工艺人员确认针迹模拟；不能仅凭名称把普通编织线条标为辫绣。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "来源页面的实物图像授权未确认；本条未复制。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：花溪苗绣",
+        "url": "https://www.ihchina.cn/art/detail/id/13987.html"
+      },
+      {
+        "title": "中央民族大学民族博物馆：背孩带",
+        "url": "https://bwg.muc.edu.cn/info/1021/1137.htm"
+      }
+    ],
+    "verification_status": "技法名称已核实；操作细节和地域差异待核实。",
+    "record_title": "辫绣"
+  },
+  {
+    "id": "c04",
+    "source_id": "C04",
+    "name": "挑花（花溪苗族挑花）",
+    "type": "craft",
+    "category": "technique_other",
+    "category_label": "其他工艺",
+    "display_category": "传统工艺",
+    "subcategory": "数纱刺绣技艺（非纹样）",
+    "region": "贵州省贵阳市花溪区相关苗族挑花。",
+    "description": "非遗项目资料称以十字绣为基本针法、数纱而绣、不用底稿，并记载“反面挑正面看”的技法特点。其图案清单包含动植物、器物、自然景物及几何化图案。",
+    "visual_characteristics": "非遗项目资料称以十字绣为基本针法、数纱而绣、不用底稿，并记载“反面挑正面看”的技法特点。其图案清单包含动植物、器物、自然景物及几何化图案。",
+    "cultural_background": "来源将花溪挑花整体的功能概括为追念先祖、记录历史、表达爱情和美化自身；不将这些功能逐一分派给每个纹样。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "可开发网格化图案编辑器作为当代辅助工具；输出需标注生成稿，避免暗示算法掌握地方传统技法。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "该项目页面的图像使用权未确认；未复制，授权待核实。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：苗绣（花溪苗绣）",
+        "url": "https://www.ihchina.cn/art/detail/id/13987.html"
+      }
+    ],
+    "verification_status": "地区、针法与整体功能描述已核实。",
+    "record_title": "挑花（花溪苗族挑花）"
+  },
+  {
+    "id": "c05",
+    "source_id": "C05",
+    "name": "锡绣",
+    "type": "craft",
+    "category": "technique_other",
+    "category_label": "其他工艺",
+    "display_category": "传统工艺",
+    "subcategory": "金属丝刺绣（非纹样）",
+    "region": "贵州剑河县南寨、敏洞、观么等乡镇。",
+    "description": "来源记载先以棉纺线在藏青棉布上按传统图案穿线挑花，再将金属锡丝条绣缀于图案中，并用彩色蚕丝线填绣空隙；形成银白与深色底布的鲜明质感。",
+    "visual_characteristics": "来源记载先以棉纺线在藏青棉布上按传统图案穿线挑花，再将金属锡丝条绣缀于图案中，并用彩色蚕丝线填绣空隙；形成银白与深色底布的鲜明质感。",
+    "cultural_background": "来源说明其核心图案寓意深刻，但未在此页面解释具体图案含义；逐项待核实。工艺不能当作纹样。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "可借鉴金属光泽与深色底布的材质对比进行现代产品实验；非锡材质需明确说明为现代替代材料。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "来源页可能含相关项目图片但未标定特定实物；未复制，授权待核实。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：花溪苗绣及相关苗绣项目资料",
+        "url": "https://www.ihchina.cn/art/detail/id/13987.html"
+      }
+    ],
+    "verification_status": "地域、材料与工序概述已核实；核心图案具体寓意待核实。",
+    "record_title": "锡绣"
+  },
+  {
+    "id": "r01",
+    "source_id": "R01",
+    "name": "蝴蝶妈妈与脊宇鸟的创世叙事",
+    "type": "context",
+    "category": "cultural_context",
+    "category_label": "文化背景与地域",
+    "display_category": "文化寓意",
+    "subcategory": "口述神话/创世叙事",
+    "region": "苗族创世神话的公开报道记录；此条引述贵州苗绣传承人龙禄颖的讲述，不代表所有苗族支系叙事版本完全一致。",
+    "description": "不是单一纹样。叙事关联“蝴蝶妈妈”“脊宇鸟”及孵化人类祖先与世间万物的情节；版本差异应继续调查。",
+    "visual_characteristics": "不是单一纹样。叙事关联“蝴蝶妈妈”“脊宇鸟”及孵化人类祖先与世间万物的情节；版本差异应继续调查。",
+    "cultural_background": "传承人称脊宇鸟是祥瑞之鸟，并讲述其帮助蝴蝶妈妈孵化人类祖先与万物。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "可制作带来源注释的故事卡或交互式时间线；插画应标为创作性演绎，避免伪装成历史图像。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "报道中图片属于原页面内容，未复制；授权待核实。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：探寻“非遗购物节”里的苗绣“密码”",
+        "url": "https://www.ihchina.cn/art/detail/id/25030.html"
+      }
+    ],
+    "verification_status": "来源中的传承人讲述已核实；口述版本、支系范围待进一步核实。",
+    "record_title": "蝴蝶妈妈与脊宇鸟的创世叙事"
+  },
+  {
+    "id": "r02",
+    "source_id": "R02",
+    "name": "摆贝苗族百鸟衣与羽毛裙",
+    "type": "context",
+    "category": "cultural_context",
+    "category_label": "文化背景与地域",
+    "display_category": "文化寓意",
+    "subcategory": "服饰地域记录",
+    "region": "贵州省榕江县摆贝苗族。",
+    "description": "摆贝百鸟衣羽毛裙以百鸟造型为主体，龙、凤穿插；服饰还见鱼、虾、石蚌、蜘蛛、蛇、链子、花树、山川河流等图案。制作涉及滚、轧、揉、舂捶等工序，并交替使用蜡染、织花、刺绣等工艺。",
+    "visual_characteristics": "摆贝百鸟衣羽毛裙以百鸟造型为主体，龙、凤穿插；服饰还见鱼、虾、石蚌、蜘蛛、蛇、链子、花树、山川河流等图案。制作涉及滚、轧、揉、舂捶等工序，并交替使用蜡染、织花、刺绣等工艺。",
+    "cultural_background": "中国非遗网将主体百鸟造型与该支系鸟图腾崇拜相联系；该解释限定于摆贝资料。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "可用分层图谱呈现图案位置与复合工艺，不把蜡染、织花或刺绣误标为纹样。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "来源页面可能展示服饰图像；未复制，图像许可待核实。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：苗族服饰",
+        "url": "https://www.ihchina.cn/project_details/15045/"
+      }
+    ],
+    "verification_status": "地域、服饰结构、图案与工艺概述已核实。",
+    "record_title": "摆贝苗族百鸟衣与羽毛裙"
+  },
+  {
+    "id": "r03",
+    "source_id": "R03",
+    "name": "花溪苗族挑花的历史与地域",
+    "type": "context",
+    "category": "cultural_context",
+    "category_label": "文化背景与地域",
+    "display_category": "文化寓意",
+    "subcategory": "地方技艺与历史记录",
+    "region": "贵州省贵阳市花溪区。",
+    "description": "来源记载该支系挑花由蜡染图案底纹上的挑花发展形成；不同时期的底布、色彩和构图有所变化。常见图案清单包括动植物、太阳、青蛙、田园、桥梁、河流等。",
+    "visual_characteristics": "来源记载该支系挑花由蜡染图案底纹上的挑花发展形成；不同时期的底布、色彩和构图有所变化。常见图案清单包括动植物、太阳、青蛙、田园、桥梁、河流等。",
+    "cultural_background": "项目资料称花溪挑花承担追念先祖、记录历史、表达爱情和美化自身等功能，也作为这一支苗族的识别标记。具体纹样需单独核验。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "可做分期展示，标出每种说法所据来源；避免把历史变化压成一种固定“古法配色”。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "来源页面图像未复制；使用授权待核实。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：苗绣（花溪苗绣）",
+        "url": "https://www.ihchina.cn/art/detail/id/13987.html"
+      }
+    ],
+    "verification_status": "来源所载地区、技艺演变概述及整体功能已核实；具体历史年代仍应以项目档案进一步校对。",
+    "record_title": "花溪苗族挑花的历史与地域"
+  },
+  {
+    "id": "r04",
+    "source_id": "R04",
+    "name": "剑河苗族锡绣的地域记录",
+    "type": "context",
+    "category": "cultural_context",
+    "category_label": "文化背景与地域",
+    "display_category": "文化寓意",
+    "subcategory": "地方技艺与材料文化",
+    "region": "贵州剑河县南寨、敏洞、观么等乡镇。",
+    "description": "以藏青棉布为载体，锡丝条形成银白色纹理，并配合彩色蚕丝线；来源形容核心图案如迷宫，但未列具体纹样释读。",
+    "visual_characteristics": "以藏青棉布为载体，锡丝条形成银白色纹理，并配合彩色蚕丝线；来源形容核心图案如迷宫，但未列具体纹样释读。",
+    "cultural_background": "来源称该技艺流传五六百年，并说明其有独特审美与鉴赏价值；具体“迷宫”图案的文化解释未提供，待核实。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "可为地域、材料、工序分别建档，做金属光泽的现代视觉试验；不可把现代印刷图案冒称锡绣实物。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "来源页面图像授权未确认；未复制。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：苗绣（花溪苗绣）及相关项目资料",
+        "url": "https://www.ihchina.cn/art/detail/id/13987.html"
+      }
+    ],
+    "verification_status": "地域、材料、流程和项目页面所载历史概述已核实；具体核心图案含义待核实。",
+    "record_title": "剑河苗族锡绣的地域记录"
+  },
+  {
+    "id": "r05",
+    "source_id": "R05",
+    "name": "贵州苗绣的地域差异与从江马安村个案",
+    "type": "context",
+    "category": "cultural_context",
+    "category_label": "文化背景与地域",
+    "display_category": "文化寓意",
+    "subcategory": "地域比较/传承人个案",
+    "region": "中国非遗网资料涉及贵州从江县斗里镇马安村、雷山、贵阳花溪、剑河、台江等地；这些资料显示不同地方形式与风格有差异。",
+    "description": "从江马安村传承人韦祖英强调构图、用色、针法，并以鱼、蝴蝶、鸳鸯、花草等生活题材为例；不应把这一个案当作全部苗绣的标准样式。",
+    "visual_characteristics": "从江马安村传承人韦祖英强调构图、用色、针法，并以鱼、蝴蝶、鸳鸯、花草等生活题材为例；不应把这一个案当作全部苗绣的标准样式。",
+    "cultural_background": "访谈支持“从生活场景取材”和因地而异；具体纹样释义须按地区与作品核实。",
+    "traditional_usage": "",
+    "modern_design_ideas": [
+      "推荐以“地区—实物—传承人口述”三层结构维护知识库；AI生成时把地域与核实状态作为必填约束。"
+    ],
+    "related_items": [],
+    "image_url": null,
+    "image_source": "报道和项目页面有图片但未复制；逐图许可待核实。",
+    "image_license": "unverified",
+    "sources": [
+      {
+        "title": "中国非遗网：韦祖英与苗绣",
+        "url": "https://www.ihchina.cn/art/detail/id/26865.html"
+      },
+      {
+        "title": "中国非遗网：花溪苗绣",
+        "url": "https://www.ihchina.cn/art/detail/id/13987.html"
+      },
+      {
+        "title": "中国非遗网：苗族服饰",
+        "url": "https://www.ihchina.cn/project_details/15045/"
+      }
+    ],
+    "verification_status": "地域差异与马安村传承人个案已核实；跨地区比较仍属有限样本。",
+    "record_title": "贵州苗绣的地域差异与从江马安村个案"
+  }
+]

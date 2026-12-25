@@ -1,0 +1,108 @@
+/* Let the AI creation workspace grow with its content and use the document scrollbar. */
+.app-shell:has(.studio-v2) {
+  height: auto;
+  min-height: 100dvh;
+  overflow: visible;
+}
+
+.studio-v2 {
+  height: auto;
+  min-height: calc(100dvh - 76px);
+  overflow: visible;
+}
+
+.connection-banner + .studio-v2 {
+  height: auto;
+  min-height: calc(100dvh - 119px);
+}
+
+.studio-v2 .studio-left {
+  min-height: calc(100dvh - 76px);
+}
+
+.studio-v2 .project-list {
+  flex: 1 0 auto;
+  overflow: visible;
+}
+
+.studio-v2 .studio-canvas {
+  height: auto;
+  min-height: calc(100dvh - 76px);
+  overflow: visible;
+}
+
+.connection-banner + .studio-v2 .studio-left,
+.connection-banner + .studio-v2 .studio-canvas {
+  min-height: calc(100dvh - 119px);
+}
+
+.studio-v2 .blank-canvas-v2,
+.studio-v2 .design-view-v2 {
+  height: auto;
+  overflow: visible;
+}
+
+.studio-v2 .blank-canvas-v2 {
+  flex: 1 0 auto;
+  min-height: 440px;
+}
+
+.studio-v2 .chat-scroll {
+  flex: 1 0 auto;
+  overflow: visible;
+}
+
+@media (max-width: 650px) {
+  .app-shell:has(.studio-v2) {
+    height: auto;
+    min-height: 100dvh;
+    overflow: visible;
+  }
+
+  .studio-v2,
+  .connection-banner + .studio-v2 {
+    display: block;
+    height: auto;
+    min-height: calc(100dvh - 60px);
+    overflow: visible;
+  }
+
+  .connection-banner + .studio-v2 {
+    min-height: calc(100dvh - 103px);
+  }
+
+  .studio-v2 .studio-left {
+    min-height: 0;
+  }
+
+  .studio-v2 .studio-canvas {
+    height: auto;
+    min-height: calc(100dvh - 60px);
+    overflow: visible;
+  }
+
+  .connection-banner + .studio-v2 .studio-canvas {
+    min-height: calc(100dvh - 103px);
+  }
+
+  .studio-v2 .blank-canvas-v2 {
+    min-height: 440px;
+  }
+
+  .studio-v2 .design-view-v2 {
+    min-height: 0;
+  }
+
+  .studio-v2 .studio-chat {
+    position: fixed;
+    inset: 60px 0 0;
+    height: auto;
+    overflow: hidden;
+  }
+
+  .studio-v2 .chat-scroll {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+  }
+}

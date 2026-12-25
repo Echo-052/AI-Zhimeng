@@ -1,0 +1,335 @@
+{
+  "description": "用户提供的“纹样图.zip”裁切图；所有图像仅作目录例图展示，来源与授权待核实。",
+  "items": [
+    {
+      "source_id": "M01",
+      "asset": "/assets/culture-examples/M01.jpg",
+      "source_file": "蝴蝶纹.jpeg",
+      "note": "名称对应",
+      "crop": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "zoom": 1.2
+      }
+    },
+    {
+      "source_id": "M02",
+      "asset": "/assets/culture-examples/M02.jpg",
+      "source_file": "脊宇鸟纹.jpeg",
+      "note": "名称对应",
+      "crop": {
+        "center_x": 0.5,
+        "center_y": 0.52,
+        "zoom": 1.18
+      }
+    },
+    {
+      "source_id": "M03",
+      "asset": "/assets/culture-examples/M03.jpg",
+      "source_file": "鱼纹鸳鸯纹.jpeg",
+      "note": "复合纹样参考",
+      "crop": {
+        "center_x": 0.3,
+        "center_y": 0.52,
+        "zoom": 1.45
+      }
+    },
+    {
+      "source_id": "M04",
+      "asset": "/assets/culture-examples/M04.jpg",
+      "source_file": "鸳鸯纹.jpeg",
+      "note": "名称对应",
+      "crop": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "zoom": 1.16
+      }
+    },
+    {
+      "source_id": "M05",
+      "asset": "/assets/culture-examples/M05.jpg",
+      "source_file": "花草纹.jpeg",
+      "note": "名称对应",
+      "crop": {
+        "center_x": 0.5,
+        "center_y": 0.52,
+        "zoom": 1.2
+      }
+    },
+    {
+      "source_id": "M06",
+      "asset": "/assets/culture-examples/M06.jpg",
+      "source_file": "百鸟纹.png",
+      "note": "名称对应",
+      "crop": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "zoom": 1.12
+      }
+    },
+    {
+      "source_id": "M07",
+      "asset": "/assets/culture-examples/M07.jpg",
+      "source_file": "龙纹.jpeg",
+      "note": "名称对应",
+      "crop": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "zoom": 1.12
+      }
+    },
+    {
+      "source_id": "M08",
+      "asset": "/assets/culture-examples/M08.jpg",
+      "source_file": "凤纹.jpeg",
+      "note": "名称对应",
+      "crop": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "zoom": 1.12
+      }
+    },
+    {
+      "source_id": "M09",
+      "asset": "/assets/culture-examples/M09.jpg",
+      "source_file": "鱼纹鸳鸯纹.jpeg",
+      "note": "相近纹样参考",
+      "crop": {
+        "center_x": 0.75,
+        "center_y": 0.52,
+        "zoom": 1.75
+      }
+    },
+    {
+      "source_id": "M10",
+      "asset": "/assets/culture-examples/M10.jpg",
+      "source_file": "石蚌纹青蛙纹.jpeg",
+      "note": "复合纹样参考",
+      "crop": {
+        "center_x": 0.33,
+        "center_y": 0.52,
+        "zoom": 1.52
+      }
+    },
+    {
+      "source_id": "M11",
+      "asset": "/assets/culture-examples/M11.jpg",
+      "source_file": "台江施洞苗族刺绣衣.png",
+      "note": "服饰局部参考",
+      "crop": {
+        "center_x": 0.72,
+        "center_y": 0.62,
+        "zoom": 1.55
+      }
+    },
+    {
+      "source_id": "M12",
+      "asset": "/assets/culture-examples/M12.jpg",
+      "source_file": "蛇纹.jpeg",
+      "note": "名称对应",
+      "crop": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "zoom": 1.12
+      }
+    },
+    {
+      "source_id": "M13",
+      "asset": "/assets/culture-examples/M13.jpg",
+      "source_file": "剑河苗族红绣锡绣盛装.png",
+      "note": "服饰边饰参考",
+      "crop": {
+        "center_x": 0.53,
+        "center_y": 0.7,
+        "zoom": 1.42
+      }
+    },
+    {
+      "source_id": "M14",
+      "asset": "/assets/culture-examples/M14.jpg",
+      "source_file": "花树纹.jpeg",
+      "note": "名称对应",
+      "crop": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "zoom": 1.12
+      }
+    },
+    {
+      "source_id": "M15",
+      "asset": "/assets/culture-examples/M15.jpg",
+      "source_file": "山川河流纹.png",
+      "note": "名称对应",
+      "crop": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "zoom": 1.1
+      }
+    },
+    {
+      "source_id": "M16",
+      "asset": "/assets/culture-examples/M16.jpg",
+      "source_file": "百鸟纹.png",
+      "note": "动物纹样参考",
+      "crop": {
+        "center_x": 0.26,
+        "center_y": 0.5,
+        "zoom": 1.7
+      }
+    },
+    {
+      "source_id": "M17",
+      "asset": "/assets/culture-examples/M17.jpg",
+      "source_file": "桃花.png",
+      "note": "刺绣局部参考",
+      "crop": {
+        "center_x": 0.5,
+        "center_y": 0.55,
+        "zoom": 1.55
+      }
+    },
+    {
+      "source_id": "M18",
+      "asset": "/assets/culture-examples/M18.jpg",
+      "source_file": "抽象符号纹.jpeg",
+      "note": "名称对应",
+      "crop": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "zoom": 1.14
+      }
+    },
+    {
+      "source_id": "M19",
+      "asset": "/assets/culture-examples/M19.jpg",
+      "source_file": "太阳纹.jpeg",
+      "note": "名称对应",
+      "crop": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "zoom": 1.14
+      }
+    },
+    {
+      "source_id": "M20",
+      "asset": "/assets/culture-examples/M20.jpg",
+      "source_file": "石蚌纹青蛙纹.jpeg",
+      "note": "复合纹样参考",
+      "crop": {
+        "center_x": 0.73,
+        "center_y": 0.52,
+        "zoom": 1.72
+      }
+    },
+    {
+      "source_id": "C01",
+      "asset": "/assets/culture-examples/C01.jpg",
+      "source_file": "平绣.png",
+      "note": "名称对应",
+      "crop": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "zoom": 1.12
+      }
+    },
+    {
+      "source_id": "C02",
+      "asset": "/assets/culture-examples/C02.jpg",
+      "source_file": "破线绣.png",
+      "note": "名称对应",
+      "crop": {
+        "center_x": 0.5,
+        "center_y": 0.52,
+        "zoom": 1.2
+      }
+    },
+    {
+      "source_id": "C03",
+      "asset": "/assets/culture-examples/C03.jpg",
+      "source_file": "辫绣祖灵纹.png",
+      "note": "名称对应",
+      "crop": {
+        "center_x": 0.5,
+        "center_y": 0.52,
+        "zoom": 1.22
+      }
+    },
+    {
+      "source_id": "C04",
+      "asset": "/assets/culture-examples/C04.jpg",
+      "source_file": "花溪苗族挑花背带.png",
+      "note": "名称对应",
+      "crop": {
+        "center_x": 0.5,
+        "center_y": 0.55,
+        "zoom": 1.28
+      }
+    },
+    {
+      "source_id": "C05",
+      "asset": "/assets/culture-examples/C05.jpg",
+      "source_file": "锡绣.png",
+      "note": "名称对应",
+      "crop": {
+        "center_x": 0.5,
+        "center_y": 0.52,
+        "zoom": 1.16
+      }
+    },
+    {
+      "source_id": "R01",
+      "asset": "/assets/culture-examples/R01.jpg",
+      "source_file": "从江岜沙苗寨绣娘展示苗绣.png",
+      "note": "相关场景参考",
+      "crop": {
+        "center_x": 0.53,
+        "center_y": 0.48,
+        "zoom": 1.18
+      }
+    },
+    {
+      "source_id": "R02",
+      "asset": "/assets/culture-examples/R02.jpg",
+      "source_file": "台江施洞苗族刺绣衣.png",
+      "note": "服饰参考",
+      "crop": {
+        "center_x": 0.5,
+        "center_y": 0.48,
+        "zoom": 1.18
+      }
+    },
+    {
+      "source_id": "R03",
+      "asset": "/assets/culture-examples/R03.jpg",
+      "source_file": "花溪苗族挑花背带.png",
+      "note": "挑花实物参考",
+      "crop": {
+        "center_x": 0.7,
+        "center_y": 0.52,
+        "zoom": 1.65
+      }
+    },
+    {
+      "source_id": "R04",
+      "asset": "/assets/culture-examples/R04.jpg",
+      "source_file": "剑河苗族锡绣上衣.png",
+      "note": "服饰参考",
+      "crop": {
+        "center_x": 0.5,
+        "center_y": 0.47,
+        "zoom": 1.18
+      }
+    },
+    {
+      "source_id": "R05",
+      "asset": "/assets/culture-examples/R05.jpg",
+      "source_file": "从江县斗里镇马安村苗族绣娘群体刺绣现场.png",
+      "note": "相关场景参考",
+      "crop": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "zoom": 1.08
+      }
+    }
+  ]
+}

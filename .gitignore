@@ -1,0 +1,50 @@
+# --- 密钥与本地配置 ---
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+backend/.venv/
+
+# --- Node / 前端 ---
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- 运行环境与打包产物 ---
+runtime/
+*.zip
+
+# --- 本地数据 ---
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.log
+storage/database/*
+storage/designs/*
+!storage/database/.gitkeep
+!storage/designs/.gitkeep
+
+# --- 编辑器与系统文件 ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
