@@ -155,7 +155,7 @@ DIFY_TIMEOUT_SECONDS=180
 │   ├── requirements.txt      后端依赖范围
 │   └── requirements-lock.txt 依赖版本锁定
 ├── dify/                     Dify Chatflow 导出文件与导入说明
-├── docs/                     技术说明、开发历程与工作流图
+├── docs/                     技术说明、开发历程、实训报告与工作流图
 ├── frontend/                 React + Vite 前端
 │   ├── public/assets/        产品模板、纹样 SVG、馆藏参考与例图
 │   ├── src/                  前端源码
@@ -179,6 +179,7 @@ DIFY_TIMEOUT_SECONDS=180
 
 ## 文档与素材
 
+- [AI织梦 · 苗绣文创设计智能体实训报告](docs/AI织梦_实训报告.docx)：实训目标、实施过程、测试结果、成果与附录（Word，约 2.1 MB）。
 - [技术实现与可复现说明](docs/技术实现与可复现说明.md)：关键算法、验证流程与复现步骤。
 - [开发历程](docs/开发历程.md)：从前期准备、工作流搭建到迭代中遇到的问题。
 - [工作流总览图](docs/images/workflow.png)。
